@@ -1,0 +1,76 @@
+{
+    "experiment": "cleaned_friday_holdout",
+    "training_rows": 200000,
+    "test_rows": 101966,
+    "negative_duration_policy": "Removed from train and test",
+    "infinity_policy": "Replaced with NaN; median imputation",
+    "accuracy": 0.7084714512680698,
+    "attack_precision": 0.965611685940353,
+    "attack_recall": 0.30243530477052855,
+    "attack_f1": 0.46060606060606063,
+    "false_positive_rate": 0.007533333333333334,
+    "confusion_matrix_labels": [
+        "BENIGN",
+        "ATTACK"
+    ],
+    "confusion_matrix": [
+        [
+            59548,
+            452
+        ],
+        [
+            29274,
+            12692
+        ]
+    ],
+    "confusion_counts": {
+        "TN": 59548,
+        "FP": 452,
+        "FN": 29274,
+        "TP": 12692
+    },
+    "friday_label_results": {
+        "BENIGN": {
+            "type": "BENIGN",
+            "rows": 60000,
+            "false_positive_rate": 0.007533333333333334
+        },
+        "Bot": {
+            "type": "ATTACK",
+            "rows": 1966,
+            "attack_detection_recall": 0.0
+        },
+        "DDoS": {
+            "type": "ATTACK",
+            "rows": 20000,
+            "attack_detection_recall": 0.63175
+        },
+        "PortScan": {
+            "type": "ATTACK",
+            "rows": 20000,
+            "attack_detection_recall": 0.00285
+        }
+    },
+    "feature_importance": {
+        "Bwd Packet Length Mean": 0.21464351040924007,
+        "Bwd Packet Length Max": 0.1361729464415877,
+        "Flow Packets/s": 0.13233292695100043,
+        "Total Length of Bwd Packets": 0.11847714120728854,
+        "Destination Port": 0.09500909672784677,
+        "Flow Duration": 0.05613230479381695,
+        "Total Backward Packets": 0.05042103407659594,
+        "Fwd Packet Length Max": 0.04520925864118577,
+        "Total Fwd Packets": 0.04381426232582172,
+        "Flow Bytes/s": 0.02188159881264769,
+        "Total Length of Fwd Packets": 0.01915535732023948,
+        "Fwd Packet Length Mean": 0.0160123253803678,
+        "Bwd Packet Length Min": 0.014696259208222345,
+        "Fwd Packet Length Min": 0.012163570201966773,
+        "FIN Flag Count": 0.009685278601388337,
+        "PSH Flag Count": 0.005752327887651404,
+        "URG Flag Count": 0.004296959295708309,
+        "ACK Flag Count": 0.0032402256550918243,
+        "SYN Flag Count": 0.0009036159353779576,
+        "RST Flag Count": 1.2695423329736225e-10
+    }
+}

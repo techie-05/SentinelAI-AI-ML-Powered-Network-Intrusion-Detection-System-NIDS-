@@ -1,0 +1,54 @@
+{
+  "dataset": "CICIDS2017 public mirror c01dsnap/CIC-IDS2017",
+  "target_mapping": {
+    "BENIGN": 0,
+    "all_non_BENIGN_labels": 1
+  },
+  "rows_used": 200000,
+  "feature_count": 20,
+  "features": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "SYN Flag Count",
+    "ACK Flag Count",
+    "FIN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "URG Flag Count"
+  ],
+  "test_metrics": {
+    "accuracy": 0.995375,
+    "precision_attack": 0.9977392614920875,
+    "recall_attack": 0.993,
+    "f1_attack": 0.9953639894750032,
+    "false_positive_rate": 0.00225,
+    "confusion_matrix_labels": [
+      "BENIGN",
+      "ATTACK"
+    ],
+    "confusion_matrix": [
+      [
+        19955,
+        45
+      ],
+      [
+        140,
+        19860
+      ]
+    ]
+  },
+  "split": "stratified random 80/20; not cross-day validation",
+  "feature_parity_warning": "Selected CICIDS2017 columns are candidates for live extraction. Scapy-derived packet lengths, flow direction, timeout and rates must be compared with CICFlowMeter before deployment."
+}

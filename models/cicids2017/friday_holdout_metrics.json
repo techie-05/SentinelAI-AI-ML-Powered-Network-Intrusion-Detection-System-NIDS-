@@ -1,0 +1,89 @@
+{
+    "experiment": "Friday independent holdout",
+    "training_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+    ],
+    "test_day": "Friday",
+    "training_rows": 200000,
+    "test_rows": 61966,
+    "features": [
+        "Destination Port",
+        "Flow Duration",
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "URG Flag Count"
+    ],
+    "test_metrics": {
+        "accuracy": 0.5251266823742052,
+        "attack_precision": 0.9881656804733728,
+        "attack_recall": 0.30243530477052855,
+        "attack_f1": 0.46312716657544245,
+        "false_positive_rate": 0.0076,
+        "confusion_matrix_labels": [
+            "BENIGN",
+            "ATTACK"
+        ],
+        "confusion_matrix": [
+            [
+                19848,
+                152
+            ],
+            [
+                29274,
+                12692
+            ]
+        ]
+    },
+    "friday_label_results": {
+        "BENIGN": {
+            "type": "BENIGN",
+            "rows": 20000,
+            "false_positive_rate": 0.0076
+        },
+        "Bot": {
+            "type": "ATTACK",
+            "rows": 1966,
+            "attack_detection_recall": 0.0
+        },
+        "DDoS": {
+            "type": "ATTACK",
+            "rows": 20000,
+            "attack_detection_recall": 0.6317
+        },
+        "PortScan": {
+            "type": "ATTACK",
+            "rows": 20000,
+            "attack_detection_recall": 0.0029
+        }
+    },
+    "sampling": {
+        "max_training_rows_per_binary_class": 100000,
+        "max_test_rows_per_original_label": 20000,
+        "random_state": 42
+    },
+    "limitations": [
+        "Offline CICIDS2017 dataset evaluation only.",
+        "Friday attack families are excluded from training.",
+        "Not independent of the original CICIDS2017 collection.",
+        "Does not establish live network detection accuracy.",
+        "Flow feature parity must still be validated."
+    ]
+}
