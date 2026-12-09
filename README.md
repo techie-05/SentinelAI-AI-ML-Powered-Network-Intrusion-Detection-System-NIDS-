@@ -2,23 +2,16 @@
 
 ### AI/ML-Powered Network Intrusion Detection System
 
-```{=html}
 <p align="center">
-```
-`<strong>`{=html}Intelligent Network Monitoring • Machine Learning •
-Live Threat Detection`</strong>`{=html}
-```{=html}
+  <strong>Intelligent Network Monitoring • Machine Learning • Live Threat Detection</strong>
 </p>
-```
-```{=html}
+
 <p align="center">
-```
-`<img src="https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white" alt="Python 3.11">`{=html}
-`<img src="https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange" alt="Scikit-learn">`{=html}
-`<img src="https://img.shields.io/badge/Network%20Capture-Scapy-green" alt="Scapy">`{=html}
-`<img src="https://img.shields.io/badge/Dashboard-Streamlit-red?logo=streamlit" alt="Streamlit">`{=html}
-`<img src="https://img.shields.io/badge/Database-SQLite-blue" alt="SQLite">`{=html}
-```{=html}
+  <img src="https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white" alt="Python 3.11">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Network%20Capture-Scapy-green" alt="Scapy">
+  <img src="https://img.shields.io/badge/Dashboard-Streamlit-red?logo=streamlit" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Database-SQLite-blue" alt="SQLite">
 </p>
 ```
 **SentinelAI** is a Python-based Network Intrusion Detection System
@@ -534,11 +527,7 @@ repository.
 
 ------------------------------------------------------------------------
 
-```{=html}
 <p align="center">
-```
-`<strong>`{=html}SentinelAI --- Bringing Machine Learning and Network
-Security Together.`</strong>`{=html}
-```{=html}
+  <strong>SentinelAI — Bringing Machine Learning and Network Security Together.</strong>
 </p>
 ```
