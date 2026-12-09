@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Database-SQLite-blue" alt="SQLite">
 </p>
 
-SentinelAI is a Python-based Network Intrusion Detection System
+**SentinelAI** is a Python-based Network Intrusion Detection System
 (NIDS) that combines rule-based detection, machine learning, and live
 network traffic monitoring.
 
@@ -530,4 +530,3 @@ repository.
 <p align="center">
   <strong>SentinelAI — Bringing Machine Learning and Network Security Together.</strong>
 </p>
-```
