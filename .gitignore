@@ -1,0 +1,44 @@
+
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local databases
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Dataset files and packet captures
+data/cicids2017/
+data/**/*.csv
+data/**/*.pcap
+data/**/*.pcapng
+
+# Experimental models
+models/isolation_forest.joblib
+models/cicids2017/random_forest_cicids2017.joblib
+models/cicids2017/friday_holdout_rf.joblib
+models/cicids2017/friday_holdout_cleaned_rf.joblib
+
+# Local backups
+app_phase1_backup.py
+SentinelAI_app_phase3_integrated.py
+requirements-working.txt
+
+# Python/editor/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
