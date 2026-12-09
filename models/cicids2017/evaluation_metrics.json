@@ -1,0 +1,112 @@
+{
+  "dataset": "CICIDS2017 public mirror",
+  "target_mapping": {
+    "BENIGN": 0,
+    "all_non_BENIGN_labels": 1
+  },
+  "rows_used": 200000,
+  "features": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Fwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Header Length.1",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "class_counts": {
+    "1": 100000,
+    "0": 100000
+  },
+  "test_metrics": {
+    "accuracy": 0.998275,
+    "precision_attack": 0.9988986232790988,
+    "recall_attack": 0.99765,
+    "f1_attack": 0.9982739212007504,
+    "false_positive_rate": 0.0011,
+    "confusion_matrix_labels": [
+      "BENIGN",
+      "ATTACK"
+    ],
+    "confusion_matrix": [
+      [
+        19978,
+        22
+      ],
+      [
+        47,
+        19953
+      ]
+    ]
+  },
+  "split": "stratified random 80/20 after deduplication and per-class sampling; not a cross-day generalization test",
+  "limitations": [
+    "Random split can still share campaign/time characteristics across train and test.",
+    "Binary ATTACK combines all non-BENIGN labels.",
+    "Dataset features are CICFlowMeter features, not automatically identical to live Scapy features.",
+    "Metrics are offline benchmark results, not live-network performance."
+  ]
+}
